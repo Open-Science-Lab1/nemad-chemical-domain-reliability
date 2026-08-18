@@ -1,0 +1,3 @@
+task,raw_rows,excluded_rows,canonical_records,chemical_systems,canonical_duplicate_groups,target_min_K,target_max_K
+TC,15577,4,15330,5212,209,0.001,1395.0
+TN,7893,2,7829,4176,57,0.0015,1070.0

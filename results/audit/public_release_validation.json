@@ -1,0 +1,29 @@
+{
+  "validation_date_utc": "2026-08-17",
+  "source_baseline": "repaired full-study execution package",
+  "python": "3.12",
+  "checks": {
+    "python_compilation": {
+      "passed": true
+    },
+    "test_suite": {
+      "collected": 24,
+      "passed": 24,
+      "failed": 0,
+      "skipped": 0,
+      "raw_data_integration_tests_enabled": true
+    },
+    "selected_scientific_outputs": {
+      "files_compared": 21,
+      "byte_identical_to_audited_baseline": true
+    },
+    "p2_refactor_equivalence": {
+      "tc_rows_compared": 200,
+      "tn_rows_compared": 200,
+      "column_order_identical": true,
+      "maximum_absolute_feature_difference": 0.0,
+      "correction_metadata_identical": true
+    }
+  },
+  "scientific_result_change": false
+}

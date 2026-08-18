@@ -1,0 +1,1271 @@
+{
+  "label": "POST-RUN TECHNICAL AUDIT",
+  "decision_scope": "technical and internal-consistency audit",
+  "checks_passed": 232,
+  "checks_failed": 0,
+  "all_checks_passed": true,
+  "metric_rows": 268,
+  "prediction_rows": 595507,
+  "uq_rows": 88,
+  "hierarchical_bootstrap_rows": 144,
+  "known_execution_deviation": {
+    "planned_model": "XGBoost",
+    "executed_substitute": "HistGradientBoostingRegressor",
+    "exact_xgboost_claim_permitted": false
+  },
+  "resource_measurement_correction": {
+    "wall_time_seconds_valid": true,
+    "rss_start_end_values_valid": false,
+    "reason": "process RSS telemetry returned the same implausible sandbox-wrapper value; memory magnitude is not claimed"
+  },
+  "checks": [
+    {
+      "check": "metric_key_uniqueness",
+      "passed": true,
+      "detail": 268
+    },
+    {
+      "check": "prediction_counts_match_metric_rows",
+      "passed": true,
+      "detail": {
+        "metric_rows": 268,
+        "prediction_rows": 595507
+      }
+    },
+    {
+      "check": "all_predictions_finite",
+      "passed": true,
+      "detail": 595507
+    },
+    {
+      "check": "all_targets_finite_positive",
+      "passed": true,
+      "detail": 595507
+    },
+    {
+      "check": "recomputed_global_coverage_90",
+      "passed": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "recomputed_global_coverage_95",
+      "passed": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "high_temperature_status_rule",
+      "passed": true,
+      "detail": 262
+    },
+    {
+      "check": "TC_ten_split_repeats",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "TC_0_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_0_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_0_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_0_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_1_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_1_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_1_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_1_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_2_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_2_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_2_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_2_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_3_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_3_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_3_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_3_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_4_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_4_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_4_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_4_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_5_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_5_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_5_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_5_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_6_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_6_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_6_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_6_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_7_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_7_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_7_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_7_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_8_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_8_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_8_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_8_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_9_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_9_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_9_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_9_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_0_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_0_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_0_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_0_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_0_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_0_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_1_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_1_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_1_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_1_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_1_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_1_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_2_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_2_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_2_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_2_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_2_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_2_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_3_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_3_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_3_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_3_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_3_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_3_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_4_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_4_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_4_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_4_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_4_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_4_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_5_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_5_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_5_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_5_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_5_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_5_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_6_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_6_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_6_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_6_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_6_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_6_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_7_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_7_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_7_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_7_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_7_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_7_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_8_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_8_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_8_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_8_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_8_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_8_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TC_9_R2_B_anchor_absent",
+      "passed": true,
+      "detail": 13549
+    },
+    {
+      "check": "TC_9_R2_Cu_anchor_absent",
+      "passed": true,
+      "detail": 13950
+    },
+    {
+      "check": "TC_9_R2_La_anchor_absent",
+      "passed": true,
+      "detail": 13259
+    },
+    {
+      "check": "TC_9_R2_Nd_anchor_absent",
+      "passed": true,
+      "detail": 13984
+    },
+    {
+      "check": "TC_9_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 12799
+    },
+    {
+      "check": "TC_9_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 13673
+    },
+    {
+      "check": "TN_ten_split_repeats",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check": "TN_0_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_0_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_0_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_0_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_1_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_1_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_1_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_1_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_2_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_2_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_2_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_2_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_3_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_3_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_3_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_3_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_4_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_4_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_4_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_4_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_5_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_5_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_5_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_5_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_6_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_6_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_6_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_6_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_7_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_7_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_7_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_7_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_8_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_8_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_8_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_8_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_9_R1G_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_9_R1G_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_9_R1D_system_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_9_R1D_formula_independence",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_0_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_0_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_0_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_0_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_0_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_0_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_1_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_1_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_1_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_1_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_1_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_1_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_2_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_2_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_2_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_2_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_2_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_2_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_3_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_3_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_3_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_3_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_3_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_3_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_4_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_4_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_4_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_4_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_4_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_4_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_5_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_5_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_5_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_5_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_5_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_5_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_6_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_6_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_6_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_6_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_6_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_6_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_7_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_7_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_7_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_7_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_7_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_7_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_8_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_8_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_8_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_8_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_8_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_8_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "TN_9_R2_Ce_anchor_absent",
+      "passed": true,
+      "detail": 7285
+    },
+    {
+      "check": "TN_9_R2_Co_anchor_absent",
+      "passed": true,
+      "detail": 6894
+    },
+    {
+      "check": "TN_9_R2_Gd_anchor_absent",
+      "passed": true,
+      "detail": 7233
+    },
+    {
+      "check": "TN_9_R2_Ge_anchor_absent",
+      "passed": true,
+      "detail": 7055
+    },
+    {
+      "check": "TN_9_R2_Ni_anchor_absent",
+      "passed": true,
+      "detail": 6940
+    },
+    {
+      "check": "TN_9_R2_Si_anchor_absent",
+      "passed": true,
+      "detail": 7180
+    },
+    {
+      "check": "all_saved_split_audits_pass",
+      "passed": true,
+      "detail": 220
+    },
+    {
+      "check": "TC_R1G_fit_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_R1G_calibration_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_R1D_fit_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TC_R1D_calibration_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_R1G_fit_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_R1G_calibration_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_R1D_fit_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "TN_R1D_calibration_records_size_match",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "r1d_representation_verified_both_targets",
+      "passed": true,
+      "detail": [
+        0.9585039705768622,
+        0.9585039705768622,
+        0.9763566033809504,
+        0.9763566033809504
+      ]
+    },
+    {
+      "check": "r1g_not_mislabeled_as_verified_shift",
+      "passed": true,
+      "detail": [
+        0.5487758389150368,
+        0.5487758389150368,
+        0.533133840233005,
+        0.533133840233005
+      ]
+    },
+    {
+      "check": "uq_uses_30_members",
+      "passed": true,
+      "detail": [
+        30
+      ]
+    },
+    {
+      "check": "uq_coverage_bounded",
+      "passed": true,
+      "detail": 88
+    },
+    {
+      "check": "uq_width_positive",
+      "passed": true,
+      "detail": 88
+    },
+    {
+      "check": "TC_representative_exact_reruns",
+      "passed": true,
+      "detail": [
+        {
+          "exactly_identical": true,
+          "max_absolute_difference": 0.0,
+          "records": 3066,
+          "regime": "R0",
+          "task": "TC"
+        },
+        {
+          "exactly_identical": true,
+          "max_absolute_difference": 0.0,
+          "records": 3066,
+          "regime": "R1G",
+          "task": "TC"
+        },
+        {
+          "exactly_identical": true,
+          "max_absolute_difference": 0.0,
+          "records": 3059,
+          "regime": "R1D",
+          "task": "TC"
+        }
+      ]
+    },
+    {
+      "check": "TN_representative_exact_reruns",
+      "passed": true,
+      "detail": [
+        {
+          "exactly_identical": true,
+          "max_absolute_difference": 0.0,
+          "records": 1566,
+          "regime": "R0",
+          "task": "TN"
+        },
+        {
+          "exactly_identical": true,
+          "max_absolute_difference": 0.0,
+          "records": 1566,
+          "regime": "R1G",
+          "task": "TN"
+        },
+        {
+          "exactly_identical": true,
+          "max_absolute_difference": 0.0,
+          "records": 1565,
+          "regime": "R1D",
+          "task": "TN"
+        }
+      ]
+    },
+    {
+      "check": "hierarchical_bootstrap_complete",
+      "passed": true,
+      "detail": 144
+    },
+    {
+      "check": "figure_1_png_and_pdf",
+      "passed": true,
+      "detail": [
+        "figure_1_study_design.png",
+        "figure_1_study_design.pdf"
+      ]
+    },
+    {
+      "check": "figure_2_png_and_pdf",
+      "passed": true,
+      "detail": [
+        "figure_2_domain_separation.png",
+        "figure_2_domain_separation.pdf"
+      ]
+    },
+    {
+      "check": "figure_3_png_and_pdf",
+      "passed": true,
+      "detail": [
+        "figure_3_point_reliability.png",
+        "figure_3_point_reliability.pdf"
+      ]
+    },
+    {
+      "check": "figure_4_png_and_pdf",
+      "passed": true,
+      "detail": [
+        "figure_4_error_vs_distance.png",
+        "figure_4_error_vs_distance.pdf"
+      ]
+    },
+    {
+      "check": "figure_5_png_and_pdf",
+      "passed": true,
+      "detail": [
+        "figure_5_ranking_reliability.png",
+        "figure_5_ranking_reliability.pdf"
+      ]
+    },
+    {
+      "check": "figure_6_png_and_pdf",
+      "passed": true,
+      "detail": [
+        "figure_6_interval_coverage.png",
+        "figure_6_interval_coverage.pdf"
+      ]
+    }
+  ],
+  "table_sha256": {
+    "tables/all_metrics.csv": "799ffdb8b0f79bf6d07cdb7bfe8496757b98a70af49db271af7478baf77ee101",
+    "tables/distance_error_associations.csv": "cb75d334fb54c6e92e3d3bdd4d221e9eb78de79548961ef35fc4c16d1a0ca13a",
+    "tables/distance_quintiles.csv": "15c2e26efbd78b51b573df93035bb096cad13e0583cb64f5aeba5a4c86e324fa",
+    "tables/domain_separation.csv": "52f78e905693da85a138878b5bec87e2a6aabac82be2f186d52144b7552ec3dc",
+    "tables/hierarchical_bootstrap_intervals.csv": "4da4532ccb98eb9ad4f0888c1bee6368635d52bd8a667c0519390efb738a737a",
+    "tables/model_representation_robustness.csv": "aa225707ed79a4366066f8c53ecb3e54fd2223941628f35b48831fb4742561e3",
+    "tables/primary_contrasts.csv": "857ebf32f0abdea318b5df4728e8175169c96002bb846b56425d85cd3e935386",
+    "tables/table_1_cohort_audit.csv": "ae95d1b5b825f7fb5d942fe2126d26e771fc18eb738ac125cb5dc102d3154e17",
+    "tables/uncertainty_metrics.csv": "4a709362a7c64b2ff1b18571cc4a3bc767b218f88aa35b2f81e3e5d72082b30a"
+  }
+}

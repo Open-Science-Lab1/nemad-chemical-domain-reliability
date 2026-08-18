@@ -1,0 +1,13 @@
+{
+  "planned_xgboost_executed": false,
+  "boosting_family_substitution_audited": true,
+  "data_gate": true,
+  "domain_gate_r1d": true,
+  "feature_gate": true,
+  "label": "FULL SCIENTIFIC EXECUTION",
+  "leakage_gate": true,
+  "model_gate": true,
+  "ranking_gate": true,
+  "reproducibility_gate": true,
+  "uncertainty_gate": true
+}

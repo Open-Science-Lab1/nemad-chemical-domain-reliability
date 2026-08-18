@@ -1,0 +1,22 @@
+{
+  "access_date_utc": "2026-08-09",
+  "commit": "f543f18e2b7d1ee80a5e9deddbd52aad7477617e",
+  "files": {
+    "TC": {
+      "bytes": 8467827,
+      "path": "data/raw/FM_with_curie.csv",
+      "readable": true,
+      "repository_path": "Dataset/FM_with_curie.csv",
+      "sha256": "5a0dbfc3f38bd6f928cd95f75ec168a5f832ef08cb186b855a02c2822ba72854"
+    },
+    "TN": {
+      "bytes": 4484070,
+      "path": "data/raw/AFM_with_Neel.csv",
+      "readable": true,
+      "repository_path": "Dataset/AFM_with_Neel.csv",
+      "sha256": "7d978c938ce8069c82fb8a11c880e0ae8de24fa50260a285b16b5fbd119c1295"
+    }
+  },
+  "label": "FULL SCIENTIFIC EXECUTION",
+  "repository_url": "https://github.com/sumanitani/NEMAD-MagneticML.git"
+}
