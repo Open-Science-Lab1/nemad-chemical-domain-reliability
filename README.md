@@ -20,6 +20,7 @@ a corrected NEMAD descriptor representation provide robustness comparisons.
 - `tests/`: deterministic unit tests and optional raw-data integration tests.
 - `config/full.yaml`: frozen full-study configuration.
 - `results/`: compact audited tables, figures, and validation summaries.
+- `scripts/figures/`: scripts used to regenerate publication figures.
 - `DATA_PROVENANCE.md`: upstream commit, file paths, and SHA-256 digests.
 - `REPRODUCIBILITY.md`: execution evidence, corrections, and analysis scope.
 
@@ -67,11 +68,6 @@ run.
 
 ## Run the full study
 
-Citation metadata are provided in `CITATION.cff`. Archived software releases
-are available at https://doi.org/10.5281/zenodo.21987259.
-
-The software is released under the MIT License. The NEMAD source datasets are
-not redistributed and remain subject to the terms of their original provider.
 An existing `outputs/full_run/` directory is protected. Replace it only when a
 new full execution is intentional:
 

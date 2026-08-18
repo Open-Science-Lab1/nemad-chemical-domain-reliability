@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.2 - 2026-08-18
+
+- Replaced Figures 1-6 with the final publication versions.
+- Added reproducible figure-generation scripts.
+- Restored matching PDF and 600-dpi PNG figure outputs.
+- Corrected the Figure 3 error bars to use sample standard deviation.
+- Clarified the Figure 5 top-decile nDCG panel label.
+- No model predictions, source result tables, or primary numerical analyses were changed.
+
 ## 1.0.1 - 2026-08-18
 
 - Added the Zenodo concept DOI and citation badge.
