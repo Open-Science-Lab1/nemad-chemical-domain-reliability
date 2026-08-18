@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+title: "Chemical-domain reliability analysis for NEMAD magnetic-temperature models"
+type: software
+version: "1.0.0"
+date-released: "2026-08-18"
+authors:
+  - name: "Open Science Lab"
+repository-code: "https://github.com/Open-Science-Lab1/nemad-chemical-domain-reliability"
