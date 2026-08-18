@@ -1,5 +1,7 @@
 # NEMAD chemical-domain reliability
 
+[![DOI](https://zenodo.org/badge/1337788406.svg)](https://doi.org/10.5281/zenodo.21987259)
+
 This repository contains the reproducible analysis used to evaluate how
 magnetic-temperature regression models behave under ordinary random-like
 splits, unseen chemical systems, representation-verified chemical shifts, and
@@ -21,8 +23,10 @@ a corrected NEMAD descriptor representation provide robustness comparisons.
 - `DATA_PROVENANCE.md`: upstream commit, file paths, and SHA-256 digests.
 - `REPRODUCIBILITY.md`: execution evidence, corrections, and analysis scope.
 
-Large feature matrices, split manifests, and row-level predictions are kept in
-the archived reproducibility deposit rather than the Git repository.
+Large feature matrices, split manifests, row-level predictions, tuning records,
+and other transient full-run artifacts are not included in the repository or
+Zenodo release. They can be regenerated from the verified upstream data using
+the frozen configuration and documented workflow.
 
 ## Installation
 
@@ -63,13 +67,11 @@ run.
 
 ## Run the full study
 
-The complete execution took approximately 95 minutes on the recorded
-nine-logical-core CPU environment and did not use a GPU.
+Citation metadata are provided in `CITATION.cff`. Archived software releases
+are available at https://doi.org/10.5281/zenodo.21987259.
 
-```bash
-.venv/bin/python run_full.py --source-repo ../nemad_upstream
-```
-
+The software is released under the MIT License. The NEMAD source datasets are
+not redistributed and remain subject to the terms of their original provider.
 An existing `outputs/full_run/` directory is protected. Replace it only when a
 new full execution is intentional:
 
@@ -98,9 +100,8 @@ Then run the post-execution consistency audit and finalization:
 
 ## Citation and licence
 
-Complete `CITATION.cff.template` with the final author list, repository URL,
-release date, and Zenodo DOI, then rename it to `CITATION.cff`.
+Citation metadata are provided in `CITATION.cff`. Archived software releases
+are available at https://doi.org/10.5281/zenodo.21987259.
 
-The temporary `LICENSE` notice reserves rights until the authors select an
-explicit software licence. Upstream dataset rights remain with the original
-provider.
+The software is released under the MIT License. The NEMAD source datasets are
+not redistributed and remain subject to the terms of their original provider.

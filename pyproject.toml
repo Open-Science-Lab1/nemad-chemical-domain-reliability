@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nemad-chemical-domain-reliability"
-version = "1.0.0"
+version = "1.0.1"
 description = "Reproducible chemical-domain reliability analysis of NEMAD magnetic-temperature models"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
